@@ -1,0 +1,11 @@
+{
+    "include": [
+        "./test.cjs"
+    ],
+    "compilerOptions": {
+        "composite": true,
+        "allowJs": true,
+        "noEmit": true,
+        "skipLibCheck": true,
+    }
+}

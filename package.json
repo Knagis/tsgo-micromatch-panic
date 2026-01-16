@@ -1,0 +1,10 @@
+{
+    "scripts": {
+        "build": "tsgo -b tsconfig.json"
+    },
+    "dependencies": {
+        "@typescript/native-preview": "7.0.0-dev.20260116.1",
+        "typescript": "5.9.3",
+        "@types/micromatch": "4.0.10"
+    }
+}
